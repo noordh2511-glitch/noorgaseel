@@ -1,0 +1,129 @@
+/* ===== POS Layout ===== */
+.pos-root {
+  display: grid;
+  grid-template-columns: 35% 65%;
+  height: 100vh;
+  font-family: system-ui, sans-serif;
+}
+
+/* ===== Services ===== */
+.pos-services {
+  border-right: 2px solid #eee;
+  padding: 16px;
+  overflow-y: auto;
+  background: #fafafa;
+}
+
+.pos-services h2 {
+  margin-bottom: 12px;
+}
+
+.service-btn {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background: #1f2937;
+  color: white;
+  cursor: pointer;
+}
+
+.service-btn:hover {
+  background: #111827;
+}
+
+/* ===== Invoice ===== */
+.pos-invoice {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.customer-row {
+  display: flex;
+  gap: 10px;
+}
+
+.customer-row input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+/* ===== Cart ===== */
+.cart {
+  flex: 1;
+  overflow-y: auto;
+  margin-top: 10px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed #ddd;
+}
+
+.qty-btn {
+  padding: 4px 10px;
+  margin: 0 4px;
+  font-size: 16px;
+}
+
+/* ===== Summary ===== */
+.summary {
+  border-top: 2px solid #eee;
+  padding-top: 10px;
+}
+
+.summary div {
+  margin-bottom: 6px;
+}
+
+/* ===== Payment Bar ===== */
+.payment-bar {
+  border-top: 3px solid #000;
+  padding-top: 10px;
+  margin-top: 10px;
+}
+
+.payment-bar input,
+.payment-bar select {
+  padding: 8px;
+  font-size: 16px;
+}
+
+.save-btn {
+  margin-top: 12px;
+  padding: 14px;
+  font-size: 18px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.save-btn:disabled {
+  background: #9ca3af;
+}
+
+/* ===== Receipt Modal ===== */
+.receipt-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.receipt-box {
+  background: white;
+  padding: 16px;
+  max-height: 90vh;
+  overflow: auto;
+  border-radius: 12px;
+}

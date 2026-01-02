@@ -1,0 +1,46 @@
+/* Reset بسيط */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  background-color: #f4f6f8;
+  color: #212529;
+  direction: rtl;
+}
+
+/* Inputs */
+input,
+select,
+button {
+  font-family: inherit;
+  font-size: 14px;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+}
+
+/* Scrollbar (اختياري – شكلي) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd3da;
+  border-radius: 4px;
+}
+@media print {
+  button {
+    display: none;
+  }
+}

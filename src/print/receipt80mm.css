@@ -1,0 +1,34 @@
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .receipt,
+  .receipt * {
+    visibility: visible;
+  }
+
+  .receipt {
+    width: 80mm;
+    font-family: monospace;
+    font-size: 12px;
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+}
+
+.receipt {
+  padding: 8px;
+}
+
+.receipt h2 {
+  text-align: center;
+  margin: 0;
+}
+
+.receipt .row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
